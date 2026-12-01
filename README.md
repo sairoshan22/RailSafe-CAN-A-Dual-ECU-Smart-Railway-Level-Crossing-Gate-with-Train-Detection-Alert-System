@@ -1,0 +1,2 @@
+# RailSafe-CAN-A-Dual-ECU-Smart-Railway-Level-Crossing-Gate-with-Train-Detection-Alert-System
+RailSafe CAN shows how automotive networking can improve railway safety. ECU1 detects the train with IR1, IR2  and shows live status on LCD. ECU2 closes the gate with a servo, drives the signal lights and sounds the buzzer. Over a reliable, fail-safe CAN link, the crossing closes in time and reopens only when the track is clear.
